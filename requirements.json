@@ -2448,6 +2448,9 @@
         "verified_by": [
           {
             "target": "e2e/smoke.mjs"
+          },
+          {
+            "target": "crates/musicus-web/src/picker.rs::tests"
           }
         ],
         "implemented_by": [
@@ -4276,6 +4279,24 @@
           },
           {
             "target": "e2e/german.mjs"
+          },
+          {
+            "target": "crates/musicus-web/src/locale.rs::tests"
+          },
+          {
+            "target": "crates/musicus-web/src/picker.rs::tests"
+          },
+          {
+            "target": "crates/musicus-web/src/names.rs::tests"
+          },
+          {
+            "target": "crates/musicus-web/src/pages/import.rs::tests"
+          },
+          {
+            "target": "crates/musicus-web/src/pages/library.rs::tests"
+          },
+          {
+            "target": "crates/musicus-web/src/pages/instruments.rs::tests"
           }
         ],
         "decided_in": [
@@ -4715,6 +4736,9 @@
           },
           {
             "target": "crates/musicus-server/tests/api.rs::instruments_are_listed_for_everyone_and_kept_while_in_use"
+          },
+          {
+            "target": "crates/musicus-web/src/pages/instruments.rs::tests"
           }
         ],
         "implemented_by": [
@@ -5033,6 +5057,12 @@
           },
           {
             "target": "crates/musicus-server/tests/api.rs::programmes_and_search"
+          },
+          {
+            "target": "crates/musicus-web/src/suggest.rs::tests"
+          },
+          {
+            "target": "crates/musicus-web/src/picker.rs::tests"
           }
         ],
         "implemented_by": [
@@ -5084,6 +5114,9 @@
           },
           {
             "target": "crates/musicus-api/src/dto.rs::score_input_trims_the_archive_number"
+          },
+          {
+            "target": "crates/musicus-web/src/pages/library.rs::tests"
           }
         ],
         "implemented_by": [

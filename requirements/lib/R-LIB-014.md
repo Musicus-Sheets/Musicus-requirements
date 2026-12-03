@@ -10,6 +10,8 @@ links:
   verified_by:
     - e2e/smoke.mjs
     - crates/musicus-server/tests/api.rs::programmes_and_search
+    - crates/musicus-web/src/suggest.rs::tests
+    - crates/musicus-web/src/picker.rs::tests
   implemented_by:
     - crates/musicus-web/src/suggest.rs
     - crates/musicus-web/src/tag_input.rs
