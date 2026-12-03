@@ -11,6 +11,7 @@ links:
     - crates/musicus-server/tests/api.rs::archive_numbers_are_free_text_searchable_and_not_unique
     - crates/musicus-api/src/naming.rs::archive_numbers
     - crates/musicus-api/src/dto.rs::score_input_trims_the_archive_number
+    - crates/musicus-web/src/pages/library.rs::tests
   implemented_by:
     - crates/musicus-server/src/routes/library.rs
     - crates/musicus-api/src/naming.rs
