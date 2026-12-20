@@ -6,7 +6,9 @@ priority: should
 status: verified
 links:
   refines: [F-ACC-004]
-  verified_by: [e2e/smoke.mjs]
+  verified_by:
+    - e2e/smoke.mjs
+    - crates/musicus-web/src/picker.rs::tests
   implemented_by:
     - crates/musicus-web/src/picker.rs
     - crates/musicus-web/src/pages/groups.rs

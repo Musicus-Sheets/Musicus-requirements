@@ -10,6 +10,7 @@ links:
   verified_by:
     - e2e/smoke.mjs
     - crates/musicus-server/tests/api.rs::instruments_are_listed_for_everyone_and_kept_while_in_use
+    - crates/musicus-web/src/pages/instruments.rs::tests
   implemented_by:
     - crates/musicus-web/src/pages/instruments.rs
     - crates/musicus-server/src/routes/groups.rs
